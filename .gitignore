@@ -1,0 +1,25 @@
+# Virtual environments
+venv/
+env/
+Driver_drowsiness_env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Dataset
+data/
+dataset/
+*.zip
+
+# Model files
+*.keras
+*.h5
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
